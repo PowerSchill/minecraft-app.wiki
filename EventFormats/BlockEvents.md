@@ -5,13 +5,13 @@
 
 ```JSON
 {
-    "game_time": "84576742",
+    "game_time": 84576742,
     "minecraft_server": "SplunkCraft",
     "world": "overworld",
     "dest": {
-      "x": "86",
-      "y": "66",
-      "z": "154"
+      "x": 86,
+      "y": 66,
+      "z": 154
     },
     "category": "block",
     "action": "break",
@@ -24,7 +24,7 @@
       "enchants": [
         {
           "enchant": "silktouch",
-          "level": "3"
+          "level": 2
         }
       ],
       "item": "DIAMOND_AXE"
